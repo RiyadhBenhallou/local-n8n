@@ -1,0 +1,15 @@
+# Secrets — keep .env.example committed
+.env
+.env.local
+.env.*.local
+
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Docker leftovers if they ever land in the repo
+*.log
